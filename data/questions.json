@@ -1761,6 +1761,607 @@
       "answer_status": "依115年英文閱讀參考答案一覽表核對",
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-020",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：食譜資訊擷取",
+      "difficulty": "易",
+      "text": "Amanda wants to make fruit tea by following the recipe. She has apples, bananas, oranges, papayas, pears, and strawberries. Which fruits can she use?",
+      "options": [
+        "Oranges, papayas and pears.",
+        "Apples, bananas and oranges.",
+        "Apples, oranges and strawberries.",
+        "Bananas, papayas and strawberries."
+      ],
+      "answer": 2,
+      "explain": "Most fruits can be used except papayas and bananas; apples, oranges and strawberries are suitable.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Best Fruit Tea You Can Make at Home\nThings to get ready: 3–4 teabags (green or black tea), half an apple, half a peach, half a pear, 20 mL lemon juice, 1,200 mL water, 30 g sugar.\nNote: Most fruits are good for making fruit tea, but not papayas or bananas.\nHow to make fruit tea: Boil water. Put teabags into hot water for 2–3 minutes and take them out. Cut fruit into small pieces. Put fruit into hot tea and wait another 5–6 minutes. Add sugar and lemon juice and stir for at least 10 seconds."
+    },
+    {
+      "id": "115-en-021",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：步驟判讀",
+      "difficulty": "易",
+      "text": "According to the reading, which is correct when making the fruit tea?",
+      "options": [
+        "Boiling water with sugar in it.",
+        "Making sure to take out the fruit.",
+        "Putting in the fruit and lemon juice at the same time.",
+        "Leaving the teabags in the pot of hot water for 2 to 3 minutes."
+      ],
+      "answer": 3,
+      "explain": "The teabags are placed in hot water for 2–3 minutes and then taken out.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Best Fruit Tea You Can Make at Home\nThings to get ready: 3–4 teabags (green or black tea), half an apple, half a peach, half a pear, 20 mL lemon juice, 1,200 mL water, 30 g sugar.\nNote: Most fruits are good for making fruit tea, but not papayas or bananas.\nHow to make fruit tea: Boil water. Put teabags into hot water for 2–3 minutes and take them out. Cut fruit into small pieces. Put fruit into hot tea and wait another 5–6 minutes. Add sugar and lemon juice and stir for at least 10 seconds."
+    },
+    {
+      "id": "115-en-022",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：漫畫理解",
+      "difficulty": "易",
+      "text": "According to the comics, what kind of person is Hawkins?",
+      "options": [
+        "He sees good things in people.",
+        "He never goes to work on time.",
+        "He blindly follows other people.",
+        "He talks about things he can’t do."
+      ],
+      "answer": 3,
+      "explain": "Hawkins repeatedly makes unrealistic promises about what he can achieve.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Comic: Hawkins ran for student leader and promised to shorten class hours and reduce school to three days a week, but lost the election. Later, as a car salesperson, he promised to sell 50 cars a month but sold only one in two months. He then promised to sell 149 the next month and was fired. The comic repeats the phrase “I bombed it.”"
+    },
+    {
+      "id": "115-en-023",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：語境字義",
+      "difficulty": "易",
+      "text": "What does it mean when we say someone bombed something?",
+      "options": [
+        "They gave it up.",
+        "They failed at it.",
+        "They were fine with it.",
+        "They were careful about it."
+      ],
+      "answer": 1,
+      "explain": "“Bombed it” means failed at it.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Comic: Hawkins ran for student leader and promised to shorten class hours and reduce school to three days a week, but lost the election. Later, as a car salesperson, he promised to sell 50 cars a month but sold only one in two months. He then promised to sell 149 the next month and was fired. The comic repeats the phrase “I bombed it.”"
+    },
+    {
+      "id": "115-en-024",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：宣傳手冊資訊擷取",
+      "difficulty": "易",
+      "text": "Which question can the brochure answer?",
+      "options": [
+        "Can I order tickets online?",
+        "How much are the tickets?",
+        "How can I get to the Marigolds’ Home?",
+        "When can I visit the Marigolds’ Home?"
+      ],
+      "answer": 3,
+      "explain": "The brochure lists opening hours and seasonal visiting times.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Marigolds’ Home\nOpening times: March–October 10:00–17:00; November–February 10:00–16:00. Closed on Mondays.\nRules: Pets are not allowed anywhere. Eating and drinking are not allowed inside buildings except the café. Picture-taking is not allowed inside Sir Archie’s House. Visitors must take off their shoes before entering the Rabbit’s Temple.\nMembers save 10% on tickets and 30% on gift-shop items."
+    },
+    {
+      "id": "115-en-025",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：規則判讀",
+      "difficulty": "易",
+      "text": "What breaks the rules for visitors to the Marigolds’ Home?",
+      "options": [
+        "Eating burgers in the Rose Garden.",
+        "Taking pictures in the Main House.",
+        "Entering the Rabbit’s Temple without shoes.",
+        "Taking pet dogs for a walk on the playground."
+      ],
+      "answer": 3,
+      "explain": "Taking pictures is prohibited inside Sir Archie’s House; the Main House is not the restricted location. Pets are prohibited everywhere. The Rabbit’s Temple requires shoes to be removed, so entering without shoes follows the rule. Eating in the Rose Garden is outdoors, not inside a building.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Marigolds’ Home\nOpening times: March–October 10:00–17:00; November–February 10:00–16:00. Closed on Mondays.\nRules: Pets are not allowed anywhere. Eating and drinking are not allowed inside buildings except the café. Picture-taking is not allowed inside Sir Archie’s House. Visitors must take off their shoes before entering the Rabbit’s Temple.\nMembers save 10% on tickets and 30% on gift-shop items."
+    },
+    {
+      "id": "115-en-026",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：地圖路線判讀",
+      "difficulty": "易",
+      "text": "Lizzy walks out of the Main House and sees the Family Library in front of her. She wants to visit the Rose Garden. How can she get there?",
+      "options": [
+        "Turn left and walk past the Main House, then go straight and turn right at the corner.",
+        "Turn left and walk past Sir Archie’s House, then turn right and walk past the Main House.",
+        "Turn right and go straight to the Farmyard, then turn right and go straight, then turn left at the corner.",
+        "Turn right and walk through the Butterfly Garden, then walk past the Rabbit’s Temple and the café."
+      ],
+      "answer": 2,
+      "explain": "This item depends on the original site map; retain the map image before using it as a normal practice item.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Marigolds’ Home\nOpening times: March–October 10:00–17:00; November–February 10:00–16:00. Closed on Mondays.\nRules: Pets are not allowed anywhere. Eating and drinking are not allowed inside buildings except the café. Picture-taking is not allowed inside Sir Archie’s House. Visitors must take off their shoes before entering the Rabbit’s Temple.\nMembers save 10% on tickets and 30% on gift-shop items.",
+      "requires_image": true
+    },
+    {
+      "id": "115-en-027",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：人物事蹟推論",
+      "difficulty": "易",
+      "text": "Why was Beatrice Harrison called the Nightingale Lady?",
+      "options": [
+        "She wrote songs about nightingales.",
+        "She sang as beautifully as a nightingale did.",
+        "She taught nightingales to sing in a radio show.",
+        "She was famous for playing music with nightingales."
+      ],
+      "answer": 3,
+      "explain": "She became famous for playing cello music together with nightingales on radio.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "English cello player Beatrice Harrison practiced in her garden and was joined by a nightingale whose birdsong sounded like her cello music. In 1924 she worked with the BBC and played in her garden on radio. The nightingales began singing with her cello. The show was popular and repeated; for twelve years Harrison played on radio with her garden friends and received 50,000 fan letters. People called her “the Nightingale Lady.”"
+    },
+    {
+      "id": "115-en-028",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：代名詞指涉",
+      "difficulty": "易",
+      "text": "Which is NOT used in the reading to mean the nightingale(s)?",
+      "options": [
+        "Her visitor.",
+        "The little singers.",
+        "The artist.",
+        "Her garden friends."
+      ],
+      "answer": 2,
+      "explain": "“The artist” refers to Beatrice Harrison, not the nightingales.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "English cello player Beatrice Harrison practiced in her garden and was joined by a nightingale whose birdsong sounded like her cello music. In 1924 she worked with the BBC and played in her garden on radio. The nightingales began singing with her cello. The show was popular and repeated; for twelve years Harrison played on radio with her garden friends and received 50,000 fan letters. People called her “the Nightingale Lady.”"
+    },
+    {
+      "id": "115-en-029",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：文章目的",
+      "difficulty": "易",
+      "text": "Why does Alex Jackson write about Rose Lacey?",
+      "options": [
+        "Because she died.",
+        "Because she is very sick.",
+        "Because she is moving away.",
+        "Because she is leaving for another job."
+      ],
+      "answer": 0,
+      "explain": "The text is a farewell tribute after Rose’s death.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Alex Jackson first met Rose Lacey at a party in 2010, where she discussed a movie. He invited her to write movie articles for Action! US. Over ten years she wrote more than 150 articles, bringing fresh perspectives to familiar movies. The tribute says she died at age 40 and made her mark on the world of movies."
+    },
+    {
+      "id": "115-en-030",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：細節擷取",
+      "difficulty": "易",
+      "text": "How did Rose Lacey and Alex Jackson get to know each other?",
+      "options": [
+        "They met at a party.",
+        "They were relatives.",
+        "They worked in the same office.",
+        "They took a course on movies together."
+      ],
+      "answer": 0,
+      "explain": "They first met at a party in 2010.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Alex Jackson first met Rose Lacey at a party in 2010, where she discussed a movie. He invited her to write movie articles for Action! US. Over ten years she wrote more than 150 articles, bringing fresh perspectives to familiar movies. The tribute says she died at age 40 and made her mark on the world of movies."
+    },
+    {
+      "id": "115-en-031",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：文章特色",
+      "difficulty": "易",
+      "text": "What is special about Rose Lacey’s articles?",
+      "options": [
+        "They are important to movie makers.",
+        "They talk about movies from a fresh angle.",
+        "They give interesting information about actors.",
+        "They are good examples of how to write stories."
+      ],
+      "answer": 1,
+      "explain": "Her articles brought out new perspectives on movies readers thought they knew.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Alex Jackson first met Rose Lacey at a party in 2010, where she discussed a movie. He invited her to write movie articles for Action! US. Over ten years she wrote more than 150 articles, bringing fresh perspectives to familiar movies. The tribute says she died at age 40 and made her mark on the world of movies."
+    },
+    {
+      "id": "115-en-032",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：流程圖與主旨",
+      "difficulty": "易",
+      "text": "Why does the title say “Glass Bottles’ Second Life”?",
+      "options": [
+        "People collect sea glass and use it to make new glass bottles.",
+        "People collect sea glass at the beach and use it to make wishes.",
+        "Glass bottles thrown into the sea become homes of sea animals.",
+        "Glass bottles thrown into the sea become sea glass used in art pieces."
+      ],
+      "answer": 3,
+      "explain": "Discarded bottles gradually become sea glass, which artists use in artworks.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Sea glass usually comes from glass bottles thrown into the sea. Waves and other garbage break bottles into small pieces. Sea water pushes the pieces along the sea floor; sharp edges slowly become rounder. After tens or hundreds of years, the outside becomes ice-like white. The pieces are pushed onto the beach and artists collect them for artworks. Fewer glass bottles in use mean less sea glass in the future."
+    },
+    {
+      "id": "115-en-033",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：流程細節",
+      "difficulty": "易",
+      "text": "According to the reading, how is sea glass made?",
+      "options": [
+        "Sea glass becomes rounder after it is pushed up to the beach.",
+        "Colder sea water helps pieces of glass become sea glass faster.",
+        "Pieces of glass become white on the outside after many years in the sea.",
+        "Glass bottles break into pieces when dug out from the sea floor."
+      ],
+      "answer": 2,
+      "explain": "After many years in the sea, the glass pieces develop an ice-like white outer color.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Sea glass usually comes from glass bottles thrown into the sea. Waves and other garbage break bottles into small pieces. Sea water pushes the pieces along the sea floor; sharp edges slowly become rounder. After tens or hundreds of years, the outside becomes ice-like white. The pieces are pushed onto the beach and artists collect them for artworks. Fewer glass bottles in use mean less sea glass in the future."
+    },
+    {
+      "id": "115-en-034",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：因果推論",
+      "difficulty": "易",
+      "text": "According to the reading, why will less sea glass be found in the future?",
+      "options": [
+        "People do not make as many glass items as before.",
+        "People have learned not to throw garbage into the sea.",
+        "Artists are using too much sea glass in their art pieces.",
+        "Waves are not big enough to push sea glass up to the beach."
+      ],
+      "answer": 0,
+      "explain": "Fewer glass bottles and bowls are being used, so fewer enter the sea.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "Sea glass usually comes from glass bottles thrown into the sea. Waves and other garbage break bottles into small pieces. Sea water pushes the pieces along the sea floor; sharp edges slowly become rounder. After tens or hundreds of years, the outside becomes ice-like white. The pieces are pushed onto the beach and artists collect them for artworks. Fewer glass bottles in use mean less sea glass in the future."
+    },
+    {
+      "id": "115-en-035",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：字義推論",
+      "difficulty": "易",
+      "text": "What does the prevalence of English mean?",
+      "options": [
+        "That English is very common.",
+        "That English is not welcomed.",
+        "That English is easy and simple.",
+        "That English is not a national language."
+      ],
+      "answer": 0,
+      "explain": "Prevalence means being widespread or common.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Future of Icelandic (Anna Adams): Icelanders worry English is prevalent in devices, media, and daily life. Many products use English and few companies adapt them for only 314,000 Icelandic speakers. Foreigners living and working in Iceland often speak English. Adams worries Icelandic may be lost.\nOur Future with Icelandic (Gunnar Eggertsson): Icelandic has 314,000 speakers, above a cited 35,000 threshold for safety. Iceland invests in teaching Icelandic to machines and schools still teach children. Eggertsson says more courses for foreigners could help the language."
+    },
+    {
+      "id": "115-en-036",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：論證方式",
+      "difficulty": "易",
+      "text": "In the first reading, which is one way that Anna Adams uses to make readers believe in her ideas?",
+      "options": [
+        "Sharing her own life stories.",
+        "Borrowing from people’s experience.",
+        "Using examples from another language.",
+        "Showing information from news reports."
+      ],
+      "answer": 1,
+      "explain": "She quotes an engineer and a teacher to support her concerns with their experiences.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Future of Icelandic (Anna Adams): Icelanders worry English is prevalent in devices, media, and daily life. Many products use English and few companies adapt them for only 314,000 Icelandic speakers. Foreigners living and working in Iceland often speak English. Adams worries Icelandic may be lost.\nOur Future with Icelandic (Gunnar Eggertsson): Icelandic has 314,000 speakers, above a cited 35,000 threshold for safety. Iceland invests in teaching Icelandic to machines and schools still teach children. Eggertsson says more courses for foreigners could help the language."
+    },
+    {
+      "id": "115-en-037",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：資訊辨識",
+      "difficulty": "易",
+      "text": "Which words in the second reading are NOT used to describe Icelandic?",
+      "options": [
+        "A language in its sickbed.",
+        "A dying language.",
+        "Our first language.",
+        "This beautiful language."
+      ],
+      "answer": 1,
+      "explain": "The answer key indicates B; the second article quotes the idea that Icelandic is in its sickbed, then challenges it, while “a dying language” is not used as its own description in that article.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Future of Icelandic (Anna Adams): Icelanders worry English is prevalent in devices, media, and daily life. Many products use English and few companies adapt them for only 314,000 Icelandic speakers. Foreigners living and working in Iceland often speak English. Adams worries Icelandic may be lost.\nOur Future with Icelandic (Gunnar Eggertsson): Icelandic has 314,000 speakers, above a cited 35,000 threshold for safety. Iceland invests in teaching Icelandic to machines and schools still teach children. Eggertsson says more courses for foreigners could help the language."
+    },
+    {
+      "id": "115-en-038",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：作者立場比較",
+      "difficulty": "易",
+      "text": "Are Anna Adams and Gunnar Eggertsson worried about the future of Icelandic?",
+      "options": [
+        "No, they are not.",
+        "Yes, they both are.",
+        "Adams is, but Eggertsson is not.",
+        "Adams is not, but Eggertsson is."
+      ],
+      "answer": 2,
+      "explain": "Adams expresses concern; Eggertsson argues the situation is not as dire, while acknowledging more can be done.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Future of Icelandic (Anna Adams): Icelanders worry English is prevalent in devices, media, and daily life. Many products use English and few companies adapt them for only 314,000 Icelandic speakers. Foreigners living and working in Iceland often speak English. Adams worries Icelandic may be lost.\nOur Future with Icelandic (Gunnar Eggertsson): Icelandic has 314,000 speakers, above a cited 35,000 threshold for safety. Iceland invests in teaching Icelandic to machines and schools still teach children. Eggertsson says more courses for foreigners could help the language."
+    },
+    {
+      "id": "115-en-039",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：跨文本比較",
+      "difficulty": "易",
+      "text": "Which idea do Anna Adams and Gunnar Eggertsson both talk about in the readings?",
+      "options": [
+        "Whether Icelanders speak better English than Icelandic.",
+        "Whether the number of Icelandic speakers is big enough.",
+        "Whether school subjects should be taught only in Icelandic.",
+        "Whether Iceland should allow more foreigners to work in Iceland."
+      ],
+      "answer": 1,
+      "explain": "Both discuss the number of Icelandic speakers and whether it is sufficient to sustain the language.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "The Future of Icelandic (Anna Adams): Icelanders worry English is prevalent in devices, media, and daily life. Many products use English and few companies adapt them for only 314,000 Icelandic speakers. Foreigners living and working in Iceland often speak English. Adams worries Icelandic may be lost.\nOur Future with Icelandic (Gunnar Eggertsson): Icelandic has 314,000 speakers, above a cited 35,000 threshold for safety. Iceland invests in teaching Icelandic to machines and schools still teach children. Eggertsson says more courses for foreigners could help the language."
+    },
+    {
+      "id": "115-en-040",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：克漏字：故事文意",
+      "difficulty": "易",
+      "text": "The king gave every child a seed and said, “Come back on New Year’s Day and show me what you have grown,” and “I will _____.”",
+      "options": [
+        "give you a piece of good land",
+        "choose a person to be the next king",
+        "put the beautiful ones in my castle",
+        "decide who will work in my garden"
+      ],
+      "answer": 1,
+      "explain": "The king intended to choose his successor.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "A king without children gave every child a seed and promised to choose his successor from those who returned with a plant. Wong watered his seed, but nothing grew. Other children claimed their seeds had grown plants. The king revealed he had boiled all seeds, so none could grow. Wong was the only honest child and later became king."
+    },
+    {
+      "id": "115-en-041",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：克漏字：上下文銜接",
+      "difficulty": "易",
+      "text": "Wong planted his seed in a pot, watered it every day, and made sure there was sun to help it grow. _____",
+      "options": [
+        "But he lost his pot a few weeks later.",
+        "Months passed but nothing grew from it.",
+        "But soon the plant that grew from it died.",
+        "The seed grew into a big tree in a short time."
+      ],
+      "answer": 1,
+      "explain": "The seed had been boiled, so nothing could grow even after months.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "A king without children gave every child a seed and promised to choose his successor from those who returned with a plant. Wong watered his seed, but nothing grew. Other children claimed their seeds had grown plants. The king revealed he had boiled all seeds, so none could grow. Wong was the only honest child and later became king."
+    },
+    {
+      "id": "115-en-042",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：克漏字：語意判讀",
+      "difficulty": "易",
+      "text": "Sung, the child of the richest family in the land, told people that a small plant was growing from his seed. He was _____.",
+      "options": [
+        "the last one to give up",
+        "the first one to share good news",
+        "the first one to bring his pot to the king",
+        "the only one to take good care of his plant"
+      ],
+      "answer": 1,
+      "explain": "He was the first to tell others that his seed had grown.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "A king without children gave every child a seed and promised to choose his successor from those who returned with a plant. Wong watered his seed, but nothing grew. Other children claimed their seeds had grown plants. The king revealed he had boiled all seeds, so none could grow. Wong was the only honest child and later became king."
+    },
+    {
+      "id": "115-en-043",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "題組：克漏字：品格推論",
+      "difficulty": "易",
+      "text": "The king said, “There is only one child who is _____ enough to be king.”",
+      "options": [
+        "wise",
+        "strong",
+        "honest",
+        "popular"
+      ],
+      "answer": 2,
+      "explain": "Wong was honest about the empty pot, which showed he was fit to be king.",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
+      "passage": "A king without children gave every child a seed and promised to choose his successor from those who returned with a plant. Wong watered his seed, but nothing grew. Other children claimed their seeds had grown plants. The king revealed he had boiled all seeds, so none could grow. Wong was the only honest child and later became king."
     }
   ]
 }
