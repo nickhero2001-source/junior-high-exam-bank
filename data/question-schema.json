@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "question_fields": {
+    "id": "string",
+    "year": "number|string",
+    "subject": "國文|英文閱讀|英文聽力|數學|社會|自然",
+    "grade": "string[]",
+    "unit": "string",
+    "difficulty": "易|中|難",
+    "type": "single_choice|constructed_response|listening",
+    "text": "string",
+    "options": "string[] (single_choice)",
+    "answer": "number (single_choice)",
+    "explain": "string",
+    "audio": "string (listening)",
+    "image": "string (optional)",
+    "passage_id": "string (optional)",
+    "tags": "string[] (optional)"
+  },
+  "notes": [
+    "題目資料與 index.html 分離，後續匯入題目不必修改頁面程式。",
+    "目前 questions.json 僅含 11 題原創示範題，並非官方歷屆題目。",
+    "官方答案需逐題核驗；圖表題需檢視原始頁面。",
+    "數學非選與聽力播放器將依此資料格式擴充。"
+  ]
+}
