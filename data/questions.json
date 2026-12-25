@@ -3519,6 +3519,797 @@
       "answer_status": "完整題幹已匯入；原圖及官方評分規準待整合",
       "source_pdf": "115年數學科試題本",
       "requires_image": true
+    },
+    {
+      "id": "115-so-001",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：臺灣氣候與災害",
+      "difficulty": "中",
+      "text": "農業部統計，受發生於2024年7月下旬的某次災害影響，全臺農業損失估計高達33億元，其中以雲林縣、臺南市、嘉義縣損失尤為慘重。此災害最可能為何？",
+      "options": [
+        "颱風帶來豪大雨淹沒農田",
+        "強勁東北季風吹襲造成水稻倒伏",
+        "梅雨季節連續降雨造成果樹浸水",
+        "強勁西南風越過山脈形成熱風使作物枯黃"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-002",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：人口移動與勞動力",
+      "difficulty": "中",
+      "text": "日本擴大自東南亞及亞洲多國招募外籍移工，以補充看護、餐飲和建築等行業短缺的勞動力。下列何者因勞動力短缺及移工來源國高度重疊，受衝擊最大？",
+      "options": [
+        "印度",
+        "美國",
+        "德國",
+        "臺灣"
+      ],
+      "answer": 3,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-003",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：農業型態",
+      "difficulty": "中",
+      "text": "某農場以衛星影像及生產過程介紹其農業活動，作物經加工後以人工方式包裝並供市場銷售。其農業特色最可能為何？",
+      "options": [
+        "作物多樣化的集約農業",
+        "單一作物的自給性農業",
+        "勞力密集的商業性農業",
+        "大規模機械化的粗放農業"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-004",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "歷史：臺灣原住民族",
+      "difficulty": "中",
+      "text": "某平埔族群居住於雪山山脈與中央山脈之間的平原，利用竹筏穿梭溪流與海岸進行漁獵及採集。其生活空間最可能位於何處？",
+      "options": [
+        "宜蘭縣",
+        "苗栗縣",
+        "屏東縣",
+        "臺東縣"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-005",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：都市化與所得分布",
+      "difficulty": "中",
+      "text": "2019年世界各國都市化程度與人均國民所得，以世界平均值劃分四區。歐洲西半部國家最可能位於哪一區？",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-006",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "歷史：古希臘城邦",
+      "difficulty": "中",
+      "text": "文獻描述某政權重視軍事教育，並有殺嬰習俗的說法；後世研究認為可能是錯誤印象。該政權最可能為何？",
+      "options": [
+        "埃及",
+        "蘇美",
+        "巴比倫",
+        "斯巴達"
+      ],
+      "answer": 3,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-007",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "歷史：經濟大恐慌",
+      "difficulty": "中",
+      "text": "漫畫呈現1931年美國社會經濟情況，內容最可能與何者有關？",
+      "options": [
+        "戈巴契夫經濟改革成效有限",
+        "二戰後歐洲百廢待舉",
+        "徵稅導致波士頓茶葉事件",
+        "美國股市崩盤引發經濟大恐慌"
+      ],
+      "answer": 3,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-008",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "歷史：戰後臺灣",
+      "difficulty": "中",
+      "text": "某時期臺灣社會出現「牙刷主義」，政府因應民心浮動及《中美共同防禦條約》即將失效而推動愛國活動。最可能與何事有關？",
+      "options": [
+        "美國在韓戰後協防臺灣海峽",
+        "美國宣布將與中華民國斷交",
+        "國共內戰使政府敗退臺灣",
+        "臺灣受到同盟國軍機空襲"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-009",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "歷史：西班牙與荷蘭時期臺灣",
+      "difficulty": "中",
+      "text": "十七世紀中期，臺灣某地原住民能說西班牙語且多人受洗為天主教徒，被荷蘭東印度公司認為具有西班牙人特質。其分布區域需依原題地圖判斷。",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-010",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "公民：文化差異",
+      "difficulty": "中",
+      "text": "日本考卷以不同符號標示答對與答錯，與臺灣慣例不同。此最適合說明何種現象？",
+      "options": [
+        "各國移民習俗多元並存",
+        "社會制度隨時間變動",
+        "不同文化間存在差異",
+        "文化交流後產生位階高低"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-011",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "公民：市場與消費",
+      "difficulty": "中",
+      "text": "購物網站更新商品資訊後，商品突然銷售一空且出現大量候補訂單。最可能的原因為何？",
+      "options": [
+        "供貨量變更為19臺",
+        "供貨量變更為999臺",
+        "售價變更為9,999元",
+        "售價變更為20,999元"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-012",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：全球化",
+      "difficulty": "中",
+      "text": "臭蟲隨觀光客、商務旅客及國際移工移動，經行李擴散至多國。上述內容主要探討何項議題？",
+      "options": [
+        "國際移工引入帶來文化衝突",
+        "區域糾紛擴大引發民生困境",
+        "高度工業化與氣候變遷關係",
+        "經濟全球化對人類生活的影響"
+      ],
+      "answer": 3,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-013",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "公民：法律與選舉權",
+      "difficulty": "中",
+      "text": "兩位縣民分別受監護宣告、被宣告褫奪公權，且設籍未滿一年。依我國法律，何者正確？",
+      "options": [
+        "皆具完全行為能力",
+        "皆曾受刑事處罰判決",
+        "皆無法參選該縣公職人員",
+        "皆不具該縣縣長投票資格"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-014",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "公民：親屬關係",
+      "difficulty": "中",
+      "text": "小蔓與母親及繼父阿德共同生活，繼父未辦理收養等法律程序。小蔓與阿德間的親屬關係為何？",
+      "options": [
+        "姻親",
+        "配偶",
+        "旁系血親",
+        "直系血親"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-015",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "歷史：美洲古文明",
+      "difficulty": "中",
+      "text": "海拔2,430公尺山脊上的古城遺跡，具有精密石造建築、梯形門窗及抗震設計，最可能位於美洲何處？",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-016",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：氣候變遷與航運",
+      "difficulty": "中",
+      "text": "2016至2019年歐亞間北極航線航行次數增加，除全球經濟成長外，最可能受何者影響？",
+      "options": [
+        "海冰融化大幅增加",
+        "全球生態保育意識興起",
+        "巴拿馬運河通行費調漲",
+        "區域全面經濟夥伴協定生效"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-017",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：能源與國際關係",
+      "difficulty": "中",
+      "text": "歐盟希望減少對俄羅斯化石燃料依賴，下列何項措施無助於達成目標？",
+      "options": [
+        "制定公共場所更嚴格暖氣供應標準",
+        "促使石油輸出國組織維持減產政策",
+        "與其他第三國簽署天然氣進口協議",
+        "積極發展綠能增加替代能源產量"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-so-018",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：河川與水土保持",
+      "difficulty": "中",
+      "text": "黃河壺口瀑布出現清流景象，最可能與何者關係密切？",
+      "options": [
+        "上游流經黃土高原，支流帶入大量泥沙",
+        "上游實施造林固沙政策，減少泥沙流入",
+        "下游恰逢雨季，大量降水使流量增加",
+        "下游興築壩堤攔阻泥沙變良田"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年社會科試題本"
+    },
+    {
+      "id": "115-na-001",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "實驗測量：天平校正",
+      "difficulty": "中",
+      "text": "上皿天平靜置於水平桌面，指針靜止時偏向左邊，應如何歸零？",
+      "options": [
+        "將左邊校準螺絲向內旋入",
+        "將兩端校準螺絲均向內旋緊",
+        "在左邊秤盤放上秤量紙",
+        "使用砝碼夾將指針撥往中央"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-002",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "化學：元素與物質分類",
+      "difficulty": "中",
+      "text": "某物質古代用於製造器具，具有良好導電、導熱及延展性，常用於電線及通訊電纜。它屬於何種物質？",
+      "options": [
+        "化合物",
+        "聚合物",
+        "金屬元素",
+        "非金屬元素"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-003",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "化學：週期表",
+      "difficulty": "中",
+      "text": "氦、氖、氬等鈍氣位於週期表第18族，具有何種性質？",
+      "options": [
+        "熔點均高於室溫",
+        "有相似的化學性質",
+        "有相似的物理性質",
+        "均由雙原子組成"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-004",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地球科學：海岸地形",
+      "difficulty": "中",
+      "text": "將不同時期海岸線套疊於2018年海岸線圖上，可呈現何項事實？",
+      "options": [
+        "2015至2016年海岸線大致往陸地方向退縮",
+        "2017至2018年海岸線大致往海方向擴張",
+        "沉積與侵蝕速率大致相等",
+        "侵蝕作用比沉積作用大"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-005",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "物理：光的反射",
+      "difficulty": "中",
+      "text": "雷射光在水平面照射垂直平面鏡，依圖示位置選擇路徑，何者反射後不會照射到牆壁？",
+      "options": [
+        "S→Q",
+        "S→P",
+        "T→R",
+        "T→P"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-006",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "生物：細胞與微觀構造",
+      "difficulty": "中",
+      "text": "顯微鏡觀察斑馬魚幼魚，依圖示灰色斑塊大小與構造比較，最可能為何？",
+      "options": [
+        "一個血紅素蛋白",
+        "一個病毒",
+        "一個粒線體",
+        "一個細胞"
+      ],
+      "answer": 3,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-007",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "物理：電流與電路",
+      "difficulty": "中",
+      "text": "電路中毫安培計 A1、A2 讀數分別為500 mA、300 mA，求 A3 讀數最接近何者？",
+      "options": [
+        "200 mA",
+        "500 mA",
+        "800 mA",
+        "1000 mA"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-008",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地球科學：地震預警",
+      "difficulty": "中",
+      "text": "學校地震預警系統在劇烈搖晃前發出警示，顯示震波約13秒後到達。可得知何者？",
+      "options": [
+        "地震波到達後會持續搖晃13秒",
+        "各縣市都有震度4級",
+        "劇烈搖晃前約有13秒避難時間",
+        "可得知地震規模為4"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-009",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "物理：凝結與露點",
+      "difficulty": "中",
+      "text": "冬春交替且濕度大時，較暖濕的室外空氣吹入較冷的室內，磁磚牆面形成水珠。原因為何？",
+      "options": [
+        "水氣遇較高溫牆面凝結",
+        "水氣遇較高溫牆面汽化",
+        "水氣遇較低溫牆面凝結",
+        "水氣遇較低溫牆面汽化"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-010",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "生物：神經系統",
+      "difficulty": "中",
+      "text": "賽跑者聽到槍聲後起跑，關於中樞神經系統各部位功能，何者正確？",
+      "options": [
+        "由甲產生聽覺",
+        "由乙調節呼吸快慢",
+        "由丙維持身體平衡",
+        "由丁主掌步伐大小"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-011",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "生物：呼吸運動",
+      "difficulty": "中",
+      "text": "盡力吸氣及盡力呼氣時肺部容納氣體量不同，依圖判斷胸腔變化何者正確？",
+      "options": [
+        "動作甲：橫膈上升且肋骨上舉",
+        "動作甲：橫膈下降且肋骨下降",
+        "動作乙：橫膈上升且肋骨下降",
+        "動作乙：橫膈下降且肋骨上舉"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-012",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "化學：實驗設計與反應速率",
+      "difficulty": "中",
+      "text": "探討氫氧化鈉濃度對皂化反應影響，若只測量產物質量而未記錄反應時間，能否得知濃度與反應速率關係？",
+      "options": [
+        "可以，濃度加倍速率變四倍",
+        "可以，濃度增加速率先增後降",
+        "不行，因為各組鹼濃度不同",
+        "不行，因為未記錄各組反應所需時間"
+      ],
+      "answer": 3,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-013",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "生物：遺傳與育種",
+      "difficulty": "中",
+      "text": "人類透過選擇具有特定特徵的玉米植株進行雜交育種，最合理的敘述為何？",
+      "options": [
+        "經由營養器官進行無性生殖",
+        "經由生殖器官進行有性生殖",
+        "親代與子代表現型都相同",
+        "親代與子代基因型都相同"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-014",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地球科學：月相變化",
+      "difficulty": "中",
+      "text": "連續14天觀察月相，第8至14天月相如圖，前7天最可能是哪種月相變化？",
+      "options": [
+        "選項A月相序列",
+        "選項B月相序列",
+        "選項C月相序列",
+        "選項D月相序列"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-na-015",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地球科學：潮汐",
+      "difficulty": "中",
+      "text": "某地每天兩次乾潮與兩次滿潮，傍晚5點海水位於當天最高，隔日若要在退潮期間的一半到達，哪個時段較適合？",
+      "options": [
+        "上午5至6點",
+        "上午8至9點",
+        "上午11至12點",
+        "下午2至3點"
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本"
+    },
+    {
+      "id": "115-na-016",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "物理：聲音與分貝",
+      "difficulty": "中",
+      "text": "以手機量測室友打鼾聲，若要用實際數據呈現聲音大小，最符合目的的描述為何？",
+      "options": [
+        "你發出70 dB的打鼾聲",
+        "你發出250 Hz的打鼾聲",
+        "打鼾聲每秒傳播340公尺",
+        "聲音振動一次只要0.004秒"
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "依115年參考答案表設定；含圖題仍須核對原圖",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年自然科試題本",
+      "requires_image": true
     }
   ]
 }
