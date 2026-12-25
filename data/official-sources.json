@@ -10,23 +10,33 @@
   "subjects": [
     {
       "name": "國文",
-      "paper": "官方歷屆試題頁所列該年度國文科試題本",
-      "include": false
+      "paper": "官方歷屆試題本",
+      "include": true
     },
     {
       "name": "英文閱讀",
-      "paper": "官方歷屆試題頁所列該年度英語科（閱讀）試題本",
-      "include": false
+      "paper": "官方英語科閱讀試題本",
+      "include": true
     },
     {
       "name": "英文聽力",
-      "paper": "官方歷屆試題頁所列該年度英語科（聽力）試題本及音檔",
-      "include": false
+      "paper": "官方英語科聽力試題本及音檔",
+      "include": true
+    },
+    {
+      "name": "數學",
+      "paper": "官方數學科試題本（選擇題及非選擇題）",
+      "include": true
     },
     {
       "name": "社會",
-      "paper": "官方歷屆試題頁所列該年度社會科試題本",
-      "include": false
+      "paper": "官方社會科試題本",
+      "include": true
+    },
+    {
+      "name": "自然",
+      "paper": "官方自然科試題本",
+      "include": true
     }
   ],
   "answer_key": "各年度選擇題參考答案一覽表（須逐題轉錄並雙重核對）",
@@ -45,5 +55,11 @@
     "113": "https://www.wincenter.com.tw/activity/wincenter/exam/2024/doc/113P_Answer.pdf",
     "114": "https://www.grow22.com/download/114/114_cp/07_114P_Answer.pdf",
     "115": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf"
+  },
+  "latest_intake": {
+    "year": 115,
+    "status": "source_files_received",
+    "manifest": "data/115-import-manifest.json",
+    "note": "115年五科題本均已收到；英文聽力另含21題與27個MP3。題幹與音檔尚未部署至公開網站。"
   }
 }
