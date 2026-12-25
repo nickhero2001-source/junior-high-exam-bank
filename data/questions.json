@@ -2362,6 +2362,513 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf",
       "passage": "A king without children gave every child a seed and promised to choose his successor from those who returned with a plant. Wong watered his seed, but nothing grew. Other children claimed their seeds had grown plants. The king revealed he had boiled all seeds, so none could grow. Wong was the only honest child and later became king."
+    },
+    {
+      "id": "115-el-001",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "辨識句意：圖片理解",
+      "difficulty": "中",
+      "text": "依據所聽到的句子，選出符合描述的圖片。",
+      "options": [
+        "圖片 A（待補原題圖）",
+        "圖片 B（待補原題圖）",
+        "圖片 C（待補原題圖）"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "04 第1題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "requires_image": true
+    },
+    {
+      "id": "115-el-002",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "辨識句意：圖片理解",
+      "difficulty": "中",
+      "text": "依據所聽到的句子，選出符合描述的圖片。",
+      "options": [
+        "圖片 A（待補原題圖）",
+        "圖片 B（待補原題圖）",
+        "圖片 C（待補原題圖）"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "05 第2題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "requires_image": true
+    },
+    {
+      "id": "115-el-003",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "辨識句意：圖片理解",
+      "difficulty": "中",
+      "text": "依據所聽到的句子，選出符合描述的圖片。",
+      "options": [
+        "圖片 A（待補原題圖）",
+        "圖片 B（待補原題圖）",
+        "圖片 C（待補原題圖）"
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "06 第3題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "requires_image": true
+    },
+    {
+      "id": "115-el-004",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "Easter is coming.",
+        "Halloween is my favorite.",
+        "I’d like a watch for my birthday."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "08 第4題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-005",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "I don’t, either.",
+        "Sure, why not?",
+        "It is a great movie."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "09 第5題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-006",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "Thank you for the pie.",
+        "Who do you want to invite?",
+        "Some chocolate cake would be good."
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "10 第6題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-007",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "All right. Good night.",
+        "Good morning to you, too.",
+        "OK, be careful on the road."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "11 第7題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-008",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "No, it’s not mine.",
+        "No, it’s not raining.",
+        "No, it’s not my table."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "12 第8題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-009",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "I’m glad you like it.",
+        "How was your Christmas?",
+        "You look good in the photos."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "13 第9題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-010",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "How much time do you need?",
+        "You should be proud of yourself.",
+        "I’m surprised you haven’t started."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "14 第10題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-011",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "基本問答",
+      "difficulty": "中",
+      "text": "依據所聽到的內容，選出一個最適合的回應。",
+      "options": [
+        "Yes. Did you like it?",
+        "Actually, you’re the first one.",
+        "No, I don’t want to be a doctor."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "15 第11題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-012",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "To go to the gym.",
+        "To clean their classroom.",
+        "To meet at the playground."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "17 第12題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-013",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "Today.",
+        "Next week.",
+        "When it plays on TV."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "18 第13題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-014",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "Use their time well.",
+        "Check their eye health.",
+        "Follow rules during a hospital visit."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "19 第14題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-015",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "They both did badly.",
+        "The boy did badly, but the girl did well.",
+        "The boy did well, but the girl did badly."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "20 第15題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-016",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "He misses it.",
+        "He feels excited about it.",
+        "He doesn’t really enjoy it."
+      ],
+      "answer": 2,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "21 第16題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-017",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "It gave very little food.",
+        "Its food and service were bad.",
+        "It allowed people to bring their pets."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "22 第17題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-018",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "Nothing.",
+        "Start a fight with her.",
+        "Talk to her and ask her to stop."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "23 第18題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-019",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "He will not read them.",
+        "He is studying too hard.",
+        "He knows how to enjoy his vacation."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "24 第19題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-020",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "They will each ride their own bikes.",
+        "The girl will give the boy a ride on her bike.",
+        "The girl will ride a bike and the boy will walk."
+      ],
+      "answer": 1,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "25 第20題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-el-021",
+      "year": "115",
+      "subject": "英文聽力",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "言談理解",
+      "difficulty": "中",
+      "text": "依據所聽到的對話或短文，選出一個最適合的答案。",
+      "options": [
+        "They are happy about it.",
+        "They don’t care about it.",
+        "They think differently about it."
+      ],
+      "answer": 0,
+      "type": "single_choice",
+      "answer_status": "已依115年參考答案表轉錄；須搭配原始音檔作答",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115P_Listening.pdf",
+      "audio_file": "26 第21題.mp3",
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
     }
   ]
 }
