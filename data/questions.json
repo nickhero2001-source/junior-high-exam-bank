@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "家庭私人會考題庫資料；示範題，非官方歷屆試題。",
+  "description": "家庭私人會考題庫；包含原創示範題及115年題本首批文字題。115年答案仍須以官方參考答案逐題核對。",
   "questions": [
     {
       "id": "p001",
@@ -221,6 +221,270 @@
       "answer": 2,
       "explain": "讀取量筒刻度時，視線應與凹液面最低處同高，以減少視差。",
       "type": "single_choice"
+    },
+    {
+      "id": "115-zh-001",
+      "year": "115",
+      "subject": "國文",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "字義辨析",
+      "difficulty": "易",
+      "text": "下列文句中的「即」字，何者為「靠近」之意？",
+      "options": [
+        "被熱水燙傷之後，應該立即用大量冷水沖洗",
+        "他們兩個人的關係若即若離，真令人難以捉摸",
+        "本活動摸彩中獎者，憑票根即可至服務臺領取獎品",
+        "我不是你的傭人，別以為我可以招之即來，揮之即去"
+      ],
+      "answer": 3,
+      "explain": "「招之即來」的「即」表示靠近、來到；其他選項分別表示立刻、似乎、就可以。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-zh-002",
+      "year": "115",
+      "subject": "國文",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "文意判讀",
+      "difficulty": "易",
+      "text": "關於椒麻雞的敘述，下列何者最接近本文的觀點？本文指出椒麻雞出身雲南，滇、緬、泰、越、寮位置鄰近，料理互相滲透、彼此影響，並傳至泰北及臺灣。",
+      "options": [
+        "料理會因地緣關係而互相影響",
+        "異鄉遊子對童年吃食特別難忘",
+        "戰火頻仍地區的料理多半偏辣",
+        "餐館會依消費者需求調整口味"
+      ],
+      "answer": 0,
+      "explain": "文章強調鄰近地區的飲食文化交流與相互影響。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-en-002",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "動詞與語意",
+      "difficulty": "易",
+      "text": "Rita ______ her dogs many times a day. That’s why they’re too fat.",
+      "options": [
+        "feeds",
+        "kisses",
+        "walks",
+        "washes"
+      ],
+      "answer": 0,
+      "explain": "句意是 Rita 一天餵狗很多次，因此狗太胖；feeds 符合語意。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-en-003",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "字彙",
+      "difficulty": "易",
+      "text": "You can ask Sophia anything about butterflies and bees. She has great ______ of insects.",
+      "options": [
+        "chances",
+        "knowledge",
+        "news",
+        "power"
+      ],
+      "answer": 1,
+      "explain": "have knowledge of 表示對……有知識、了解。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-en-004",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "字彙與語意",
+      "difficulty": "易",
+      "text": "Adam slept ______ last night because he kept waking up from bad dreams.",
+      "options": [
+        "deeply",
+        "early",
+        "terribly",
+        "quickly"
+      ],
+      "answer": 2,
+      "explain": "因為惡夢而不斷醒來，表示睡得很糟，terribly 符合語意。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-math-001",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "二元一次聯立方程式",
+      "difficulty": "易",
+      "text": "解二元一次聯立方程式：x＋2y＝5，2x－2y＝1，求 x 值。",
+      "options": [
+        "−4",
+        "−2",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "兩式相加得 3x＝6，因此 x＝2。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-math-004",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "機率",
+      "difficulty": "中",
+      "text": "甲袋有標記 2、3、4 的三顆球，乙袋有標記 3、4、5 的三顆球。兩袋各隨機抽一球，抽出的兩球數字總和為多少的機率最大？",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "九種等可能組合中，總和為 7 的組合有 (2,5)、(3,4)、(4,3)，共三種，機率最大。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-math-005",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "數值運算",
+      "difficulty": "易",
+      "text": "算式 2.45 × 98.7 − (−0.55) × 98.7 的值介於下列哪兩個數之間？",
+      "options": [
+        "150，200",
+        "200，250",
+        "250，300",
+        "300，350"
+      ],
+      "answer": 2,
+      "explain": "提出公因數 98.7，得 (2.45＋0.55)×98.7＝3×98.7＝296.1，介於 250 與 300 之間。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-soc-001",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：臺灣氣候",
+      "difficulty": "易",
+      "text": "農業部統計，2024 年 7 月下旬某次災害造成全臺農業損失，其中雲林縣、臺南市、嘉義縣尤為慘重。此災害最可能為何？",
+      "options": [
+        "颱風帶來的豪大雨淹沒農田",
+        "強勁東北季風吹襲造成水稻倒伏",
+        "梅雨季節的連續降雨造成果樹浸水",
+        "強勁西南風越過山脈形成熱風使作物枯黃"
+      ],
+      "answer": 0,
+      "explain": "7 月下旬且造成西南部農損，最符合夏季颱風帶來豪雨的情境。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-soc-002",
+      "year": "115",
+      "subject": "社會",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "地理：人口與移工",
+      "difficulty": "中",
+      "text": "日本擴大從多個亞洲國家招募外籍移工，以補充看護、餐飲及建築等行業勞動力。下列何者因同樣面臨勞動力短缺且移工來源國高度重疊，受衝擊最大？",
+      "options": [
+        "印度",
+        "美國",
+        "德國",
+        "臺灣"
+      ],
+      "answer": 3,
+      "explain": "臺灣與日本的外籍移工來源國重疊，且同樣面臨勞動力需求。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-nat-002",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "物質分類：元素與化合物",
+      "difficulty": "易",
+      "text": "某種物質早期透過採礦、冶煉取得，具有良好導電性、導熱性和延展性，可製成電線及通訊電纜。它應屬於何種物質？",
+      "options": [
+        "化合物",
+        "聚合物",
+        "金屬元素",
+        "非金屬元素"
+      ],
+      "answer": 2,
+      "explain": "良好導電性、導熱性及延展性是金屬的典型性質。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
+    },
+    {
+      "id": "115-nat-003",
+      "year": "115",
+      "subject": "自然",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "元素週期表",
+      "difficulty": "易",
+      "text": "氦（He）、氖（Ne）、氬（Ar）等鈍氣位於週期表第 18 族，這些元素具有何種性質？",
+      "options": [
+        "熔點均高於室溫",
+        "有相似的化學性質",
+        "有相似的物理性質",
+        "均由雙原子所組成"
+      ],
+      "answer": 1,
+      "explain": "同族元素最主要的共同特徵是具有相似的化學性質。",
+      "type": "single_choice",
+      "answer_status": "待官方答案核對"
     }
   ]
 }
