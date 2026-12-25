@@ -2869,6 +2869,494 @@
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "26 第21題.mp3",
       "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+    },
+    {
+      "id": "115-ma-001",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "二元一次聯立方程式",
+      "difficulty": "中",
+      "text": "解二元一次聯立方程式 x + 2y = 5、2x − 2y = 1，得 x 值為何？",
+      "options": [
+        "−4",
+        "−2",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "聯立兩式相加得 3x=6，因此 x=2。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-002",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "立體圖形與角度",
+      "difficulty": "中",
+      "text": "直角柱 ABCDEF 的底面為正三角形。判斷此角柱中的 ∠ABC、∠BCF 的度數分別為何？",
+      "options": [
+        "∠ABC=90°，∠BCF=90°",
+        "∠ABC=60°，∠BCF=60°",
+        "∠ABC=90°，∠BCF=60°",
+        "∠ABC=60°，∠BCF=90°"
+      ],
+      "answer": 3,
+      "explain": "底面為正三角形，因此底面角為 60°；直角柱側面與底面垂直，∠BCF 為 90°。仍須搭配原圖確認角的標示位置。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-003",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "平方根與最簡根式",
+      "difficulty": "中",
+      "text": "若 √504 的最簡根式為 a√b，則 a+b 之值為何？",
+      "options": [
+        "13",
+        "19",
+        "20",
+        "50"
+      ],
+      "answer": 2,
+      "explain": "√504=√(36×14)=6√14，因此 a+b=6+14=20。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-004",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "機率",
+      "difficulty": "中",
+      "text": "甲袋有標記 2、3、4 的三顆球；乙袋有標記 3、4、5 的三顆球。兩袋各抽一球，抽出的兩球數字總和為多少的機率最大？",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "總和 7 的組合有 (2,5)、(3,4)、(4,3)，共三種，機率最大。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-005",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "數的運算",
+      "difficulty": "中",
+      "text": "算式 2.45×98.7 − (−0.55)×98.7 之值介於下列哪兩個數之間？",
+      "options": [
+        "150，200",
+        "200，250",
+        "250，300",
+        "300，350"
+      ],
+      "answer": 2,
+      "explain": "提出公因數 98.7，得 (2.45+0.55)×98.7=3×98.7=296.1，介於 250 與 300。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-006",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "統計表與資料判讀",
+      "difficulty": "中",
+      "text": "文旦依重量分為小果、中果、大果，再依品質分為良級、優級、特級。良級或大果不受喜愛，其餘包裝販售的文旦總重量為多少公斤？",
+      "options": [
+        "620",
+        "630",
+        "700",
+        "720"
+      ],
+      "answer": 1,
+      "explain": "表格資料（公斤）：小果：良50、優180、特270；中果：良20、優100、特80；大果：良10、優40、特50。排除良級及大果，保留小果優/特與中果優/特：180+270+100+80=630 公斤。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-007",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "多項式除法",
+      "difficulty": "中",
+      "text": "計算多項式 4x²−3x−5 除以 x+2 後，所得商式與餘式兩者之和為何？",
+      "options": [
+        "4x+6",
+        "4x+10",
+        "−7x−5",
+        "−11x−1"
+      ],
+      "answer": 0,
+      "explain": "綜合除法得商式 4x−11、餘式 17，兩者相加為 4x+6。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-008",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "科學記號與面積比例",
+      "difficulty": "中",
+      "text": "培養皿上均勻分布細菌，圖中甲、乙、丙三區域細菌數分別為 4.4×10⁵、7.3×10⁶、5.4×10⁷ 個，何者可能是丁區域細菌數？",
+      "options": [
+        "1.7×10⁵ 個",
+        "1.7×10⁶ 個",
+        "1.7×10⁷ 個",
+        "1.7×10⁸ 個"
+      ],
+      "answer": 2,
+      "explain": "細菌均勻分布，數量與區域面積成正比；需依原圖比較丁區域面積，請搭配原始圖示作答。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-009",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "一元二次方程式",
+      "difficulty": "中",
+      "text": "一元二次方程式 2x(x+7)−10(x+7)=0 的兩根為 a、b，且 a>b，求 a+2b。",
+      "options": [
+        "−13",
+        "−9",
+        "−4",
+        "−3"
+      ],
+      "answer": 1,
+      "explain": "因式分解為 (x+7)(2x−10)=0，兩根為 5、−7，故 a=5、b=−7，a+2b=−9。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-010",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "比例式與折扣",
+      "difficulty": "中",
+      "text": "書店活動：購買書籍原價合計滿 1100 元折 200 元。哥哥的書原價 720 元，兄妹依各自書籍原價比例分攤折扣後的總金額；哥哥分攤 600 元，妹妹的書原價是多少？",
+      "options": [
+        "360",
+        "380",
+        "460",
+        "480"
+      ],
+      "answer": 3,
+      "explain": "折扣後總額為 900 元。哥哥負擔比例為 600/900=2/3，也等於 720/(720+x)，解得 x=360。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-011",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "數線與代數式比較",
+      "difficulty": "中",
+      "text": "數線上 A(a)、B(b)、P(a+b) 依序由左至右排列。點 Q(b−a) 的位置何者正確？",
+      "options": [
+        "在 B 的右邊",
+        "介於 A、B 之間",
+        "介於 P、A 之間",
+        "在 P 的左邊"
+      ],
+      "answer": 0,
+      "explain": "由 P<A 得 a+b<a，故 b<0；又 A<B 得 a<b，因此 b−a>0，Q 在 B（負數）的右邊。原圖仍建議保留供視覺理解。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-012",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "全等三角形與周長",
+      "difficulty": "難",
+      "text": "△ABC 邊上有 D、E、F 三點。若 BE=AF、∠BED=∠AFC、ED=FC，根據圖中標示長度，求四邊形 ADEF 周長。",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "25"
+      ],
+      "answer": 1,
+      "explain": "此題需依原圖中的線段標示及幾何關係推理，尚待原圖整合及逐步驗證解析。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-013",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "坐標平面與直線方程式",
+      "difficulty": "難",
+      "text": "坐標平面上一條直線 L 與 x 軸平行，且通過點 (−3,−1)，則 L 的方程式為何？",
+      "options": [
+        "x=−3",
+        "y=−3",
+        "x=−1",
+        "y=−1"
+      ],
+      "answer": 3,
+      "explain": "與 x 軸平行的直線為水平線，y 值固定為 −1。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-014",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "二次函數圖形與極值",
+      "difficulty": "難",
+      "text": "二次函數 y=−(x+5)²−20 的圖形上，甲認為有點的 y 坐標為 −15，乙認為有點的 y 坐標為 25。何者正確？",
+      "options": [
+        "甲、乙皆正確",
+        "甲、乙皆錯誤",
+        "甲正確，乙錯誤",
+        "甲錯誤，乙正確"
+      ],
+      "answer": 1,
+      "explain": "因 (x+5)²≥0，所以 y≤−20，−15 與 25 均不可能，甲乙皆錯誤。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-015",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "正多邊形與角度",
+      "difficulty": "難",
+      "text": "圖中有一正六邊形 ABCDEF 與一正 n 邊形，G、E、H、I 為正 n 邊形連續四個頂點，F 在 GE 上，C、D、H、I 共線，求 n。",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "需依原圖的共線與頂點位置建立內角關係，待原始圖形整合後補上推導。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-016",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "三角形角平分線與中點",
+      "difficulty": "難",
+      "text": "△ABC 中 ∠ABC=90°，D 為 AC 中點，E 在 BD 上，AE 為 ∠BAC 角平分線。若 ∠C=40°，求 ∠AEB。",
+      "options": [
+        "105°",
+        "110°",
+        "115°",
+        "120°"
+      ],
+      "answer": 0,
+      "explain": "需依圖中 D、E 的位置及角平分線條件推導，待圖形整合後補上完整解析。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-017",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "等比數列與成長率",
+      "difficulty": "難",
+      "text": "某國 2023 年全國用電量為 2700 億度，預估 2024～2030 年逐年增加，且每年增加量為前一年的 2.5%。2030 年用電量為何？",
+      "options": [
+        "2700×(1.025)⁷",
+        "2700×(1.025)⁸",
+        "2700+7×2700×0.025",
+        "2700+8×2700×0.025"
+      ],
+      "answer": 0,
+      "explain": "2023 至 2030 共經過 7 次年度成長，因此為 2700×(1.025)⁷。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
+    },
+    {
+      "id": "115-ma-018",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "圓與菱形性質",
+      "difficulty": "難",
+      "text": "圓 O 與菱形 ABCD 中，A、B、D 在圓上，C 在圓內，O 在 AC 上。若圓半徑為 13，BD=24，求 CO。",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "需搭配原圖，利用菱形對角線性質及圓半徑建立關係，待圖形整合後補上推導。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-019",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "圓周角與長方形",
+      "difficulty": "難",
+      "text": "圓上 A、B、C、D 四點依序排列，弧 AB=87°、BC=91°、CD=88°、AD=94°。在圓上找 E、F，使四邊形 ABEF 為長方形，E、F 的位置何者正確？",
+      "options": [
+        "E 在 BC 上，F 在 CD 上",
+        "E 在 BC 上，F 在 AD 上",
+        "E 在 CD 上，F 在 CD 上",
+        "E 在 CD 上，F 在 AD 上"
+      ],
+      "answer": 3,
+      "explain": "需依原圖確認四點排列及 E、F 的弧段位置，待圖形整合後補上解析。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本",
+      "requires_image": true
+    },
+    {
+      "id": "115-ma-020",
+      "year": "115",
+      "subject": "數學",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "因數與質因數",
+      "difficulty": "難",
+      "text": "正整數 M 除了 M 外最大的因數是 2²×11；正整數 N 除了 N 外最大的因數是 3×13。甲：8 一定是 M 的因數；乙：9 一定是 N 的因數。何者正確？",
+      "options": [
+        "甲、乙皆正確",
+        "甲、乙皆錯誤",
+        "甲正確，乙錯誤",
+        "甲錯誤，乙正確"
+      ],
+      "answer": 2,
+      "explain": "若最大真因數為 d，則原數可寫成 d×p，其中 p 為最小質因數。M=44p、N=39q，p、q 不一定分別使 8、9 成為因數，因此兩者都不一定成立。",
+      "type": "single_choice",
+      "answer_status": "已依115年數學參考答案表設定；圖形題仍須搭配原圖覆核",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "115年數學科試題本"
     }
   ]
 }
