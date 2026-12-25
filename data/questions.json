@@ -276,9 +276,9 @@
         "九年級",
         "跨年級"
       ],
-      "unit": "動詞與語意",
+      "unit": "動詞語意",
       "difficulty": "易",
-      "text": "Rita ______ her dogs many times a day. That’s why they’re too fat.",
+      "text": "Rita _____ her dogs many times a day. That’s why they’re too fat.",
       "options": [
         "feeds",
         "kisses",
@@ -286,10 +286,11 @@
         "washes"
       ],
       "answer": 0,
-      "explain": "句意是 Rita 一天餵狗很多次，因此狗太胖；feeds 符合語意。",
+      "explain": "餵食太多次導致狗狗太胖，選 feeds。",
       "type": "single_choice",
-      "answer_status": "已依115年選擇題參考答案一覽表核對",
-      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
     },
     {
       "id": "115-en-003",
@@ -299,9 +300,9 @@
         "九年級",
         "跨年級"
       ],
-      "unit": "字彙",
+      "unit": "名詞搭配",
       "difficulty": "易",
-      "text": "You can ask Sophia anything about butterflies and bees. She has great ______ of insects.",
+      "text": "You can ask Sophia anything about butterflies and bees. She has great _____ of insects.",
       "options": [
         "chances",
         "knowledge",
@@ -309,10 +310,11 @@
         "power"
       ],
       "answer": 1,
-      "explain": "have knowledge of 表示對……有知識、了解。",
+      "explain": "have knowledge of 表示對……有知識。",
       "type": "single_choice",
-      "answer_status": "已依115年選擇題參考答案一覽表核對",
-      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
     },
     {
       "id": "115-en-004",
@@ -322,9 +324,9 @@
         "九年級",
         "跨年級"
       ],
-      "unit": "字彙與語意",
+      "unit": "副詞語意",
       "difficulty": "易",
-      "text": "Adam slept ______ last night because he kept waking up from bad dreams.",
+      "text": "Adam slept _____ last night because he kept waking up from bad dreams.",
       "options": [
         "deeply",
         "early",
@@ -332,10 +334,11 @@
         "quickly"
       ],
       "answer": 2,
-      "explain": "因為惡夢而不斷醒來，表示睡得很糟，terribly 符合語意。",
+      "explain": "因惡夢而不斷醒來，睡得很糟，選 terribly。",
       "type": "single_choice",
-      "answer_status": "已依115年選擇題參考答案一覽表核對",
-      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
     },
     {
       "id": "115-math-001",
@@ -1398,6 +1401,366 @@
       "type": "single_choice",
       "answer_status": "已依115年國中教育會考選擇題參考答案一覽表核對",
       "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php"
+    },
+    {
+      "id": "115-en-005",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "動詞搭配",
+      "difficulty": "易",
+      "text": "Tara enjoys being with all kinds of animals; she even _____ a snake as a pet.",
+      "options": [
+        "drops",
+        "gives",
+        "keeps",
+        "makes"
+      ],
+      "answer": 2,
+      "explain": "keep an animal as a pet 表示飼養寵物。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-006",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "介系詞",
+      "difficulty": "易",
+      "text": "Little Eric chose the doll _____ big brown eyes because it was the cutest in the store.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "with"
+      ],
+      "answer": 3,
+      "explain": "with 表示具有、帶有。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-007",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "形容詞語意",
+      "difficulty": "易",
+      "text": "After four hours of mountain climbing, Rosa’s legs got _____, so she took a rest on the top of the mountain.",
+      "options": [
+        "dirty",
+        "sick",
+        "sore",
+        "strong"
+      ],
+      "answer": 2,
+      "explain": "長時間爬山後雙腿痠痛，選 sore。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-008",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "附加問句",
+      "difficulty": "易",
+      "text": "Having three cups of coffee a day can’t be bad for our health, _____?",
+      "options": [
+        "can it",
+        "can they",
+        "is it",
+        "are they"
+      ],
+      "answer": 0,
+      "explain": "主句有 can，附加問句沿用 can；主詞片語視為 it。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-009",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "代名詞",
+      "difficulty": "易",
+      "text": "You can’t push that door open with only one hand. It’s too heavy. You have to use _____!",
+      "options": [
+        "all",
+        "another",
+        "both",
+        "one"
+      ],
+      "answer": 2,
+      "explain": "必須使用雙手，選 both。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-010",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "名詞子句",
+      "difficulty": "易",
+      "text": "Alan works hard in his new job, and he wants to know _____ his boss feels about him.",
+      "options": [
+        "how",
+        "that",
+        "whether",
+        "why"
+      ],
+      "answer": 0,
+      "explain": "how his boss feels about him 表示老闆對他的感覺如何。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-011",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "關係子句",
+      "difficulty": "易",
+      "text": "I thought the girl _____ was Kate, but it was her sister, Candy. They sounded almost the same.",
+      "options": [
+        "answered the phone",
+        "she answered the phone",
+        "who answered the phone",
+        "and answered the phone"
+      ],
+      "answer": 2,
+      "explain": "who 引導形容詞子句修飾 the girl。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-012",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "代名詞",
+      "difficulty": "易",
+      "text": "Ken is going abroad with a woman he met online, though he doesn’t know _____ well.",
+      "options": [
+        "her",
+        "each other",
+        "any",
+        "another"
+      ],
+      "answer": 0,
+      "explain": "know her well 指不太認識她。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-013",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "片語語意",
+      "difficulty": "易",
+      "text": "Joe is happy he is not at the _____ of the class now. His grades are better than half of his classmates’ this school year.",
+      "options": [
+        "side",
+        "front",
+        "center",
+        "bottom"
+      ],
+      "answer": 3,
+      "explain": "not at the bottom of the class 指不再是班上成績末段。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-014",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "形容詞語意",
+      "difficulty": "易",
+      "text": "Look! There is not a cloud in the sky. I think the chances of getting some rain today are really _____.",
+      "options": [
+        "far",
+        "good",
+        "possible",
+        "small"
+      ],
+      "answer": 3,
+      "explain": "晴朗無雲，降雨機率很小，選 small。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-015",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "動詞比喻",
+      "difficulty": "易",
+      "text": "On windy days, the flowers in my garden _____ like shy children with their heads down.",
+      "options": [
+        "bow",
+        "fall",
+        "rise",
+        "smell"
+      ],
+      "answer": 0,
+      "explain": "bow 意為鞠躬、低頭，呼應花朵低垂。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-016",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "時態",
+      "difficulty": "易",
+      "text": "Mr. Olson went to the doctor when he found he _____ his hair. He hoped he would be able to keep his thick hair.",
+      "options": [
+        "was losing",
+        "is losing",
+        "will lose",
+        "has lost"
+      ],
+      "answer": 0,
+      "explain": "過去發現當時正逐漸掉髮，使用過去進行式。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-017",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "過去式",
+      "difficulty": "易",
+      "text": "Before becoming a movie star, she _____ the floors at the supermarket.",
+      "options": [
+        "mops",
+        "is mopping",
+        "has mopped",
+        "mopped"
+      ],
+      "answer": 3,
+      "explain": "描述成名前的過去工作，使用 mopped。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-018",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "片語",
+      "difficulty": "易",
+      "text": "Our dog Lassie hides under the bed every time the moon comes out. She has been _____ for years, but we don’t know why.",
+      "options": [
+        "it",
+        "like this",
+        "like us",
+        "that"
+      ],
+      "answer": 1,
+      "explain": "has been like this 表示多年來一直如此。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
+    },
+    {
+      "id": "115-en-019",
+      "year": "115",
+      "subject": "英文閱讀",
+      "grade": [
+        "九年級",
+        "跨年級"
+      ],
+      "unit": "現在進行式",
+      "difficulty": "易",
+      "text": "Tom: Sam, could you help me in the kitchen now? Sam: No, I _____ TV. It’s the most important game of the season.",
+      "options": [
+        "watch",
+        "watched",
+        "have watched",
+        "am watching"
+      ],
+      "answer": 3,
+      "explain": "now 表示此刻正在看電視，使用 am watching。",
+      "type": "single_choice",
+      "answer_status": "依115年英文閱讀參考答案一覽表核對",
+      "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
+      "source_pdf": "https://invoice.cof.tw/cap/2026/115P_English.pdf"
     }
   ]
 }
