@@ -2386,7 +2386,9 @@
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "04 第1題.mp3",
       "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
-      "requires_image": true
+      "requires_image": true,
+      "audio": "/audio/115-el-001.mp3",
+      "image": "/images/115-el-001.jpg"
     },
     {
       "id": "115-el-002",
@@ -2411,7 +2413,9 @@
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "05 第2題.mp3",
       "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
-      "requires_image": true
+      "requires_image": true,
+      "audio": "/audio/115-el-002.mp3",
+      "image": "/images/115-el-002.jpg"
     },
     {
       "id": "115-el-003",
@@ -2436,7 +2440,9 @@
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "06 第3題.mp3",
       "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
-      "requires_image": true
+      "requires_image": true,
+      "audio": "/audio/115-el-003.mp3",
+      "image": "/images/115-el-003.jpg"
     },
     {
       "id": "115-el-004",
@@ -2460,7 +2466,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "08 第4題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-004.mp3"
     },
     {
       "id": "115-el-005",
@@ -2484,7 +2491,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "09 第5題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-005.mp3"
     },
     {
       "id": "115-el-006",
@@ -2508,7 +2516,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "10 第6題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-006.mp3"
     },
     {
       "id": "115-el-007",
@@ -2532,7 +2541,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "11 第7題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-007.mp3"
     },
     {
       "id": "115-el-008",
@@ -2556,7 +2566,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "12 第8題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-008.mp3"
     },
     {
       "id": "115-el-009",
@@ -2580,7 +2591,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "13 第9題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-009.mp3"
     },
     {
       "id": "115-el-010",
@@ -2604,7 +2616,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "14 第10題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-010.mp3"
     },
     {
       "id": "115-el-011",
@@ -2628,7 +2641,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "15 第11題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-011.mp3"
     },
     {
       "id": "115-el-012",
@@ -2652,7 +2666,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "17 第12題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-012.mp3"
     },
     {
       "id": "115-el-013",
@@ -2676,7 +2691,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "18 第13題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-013.mp3"
     },
     {
       "id": "115-el-014",
@@ -2700,7 +2716,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "19 第14題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-014.mp3"
     },
     {
       "id": "115-el-015",
@@ -2724,7 +2741,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "20 第15題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-015.mp3"
     },
     {
       "id": "115-el-016",
@@ -2748,7 +2766,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "21 第16題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-016.mp3"
     },
     {
       "id": "115-el-017",
@@ -2772,7 +2791,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "22 第17題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-017.mp3"
     },
     {
       "id": "115-el-018",
@@ -2796,7 +2816,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "23 第18題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-018.mp3"
     },
     {
       "id": "115-el-019",
@@ -2820,7 +2841,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "24 第19題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-019.mp3"
     },
     {
       "id": "115-el-020",
@@ -2844,7 +2866,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "25 第20題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-020.mp3"
     },
     {
       "id": "115-el-021",
@@ -2868,7 +2891,8 @@
       "answer_source": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf",
       "source_pdf": "115P_Listening.pdf",
       "audio_file": "26 第21題.mp3",
-      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間"
+      "audio_status": "原始音檔已在使用者提供的 ZIP 中；尚未部署至受保護的音訊儲存空間",
+      "audio": "/audio/115-el-021.mp3"
     },
     {
       "id": "115-ma-001",
