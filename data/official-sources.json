@@ -31,5 +31,19 @@
   ],
   "answer_key": "各年度選擇題參考答案一覽表（須逐題轉錄並雙重核對）",
   "official_index": "https://cap.rcpet.edu.tw/examination.html",
-  "note": "本索引只登錄官方來源位置，不包含題目全文。正式題目內容及解析須在確認來源檔案、題目著作權使用範圍並逐題校對後匯入。"
+  "note": "來源索引已擴充至111–115年各年度學校公告附件頁及參考答案檔案。這些頁面可確認題本與答案附件存在，但本次尚未成功取得可供逐題擷取的PDF位元組；因此不宣稱題目或答案已匯入。正式題目全文另涉及著作權與網站再散布授權，現階段優先採官方題本連結、逐題答案資料及自行撰寫解析的方式，待確認授權後再決定是否將題幹與選項存入網站。",
+  "source_pages": {
+    "111": "https://cgjh.hcc.edu.tw/p/406-1032-346681,r1140.php",
+    "112": "https://cgjh.hcc.edu.tw/p/405-1032-392279,c5426.php",
+    "113": "https://cgjh.hcc.edu.tw/p/405-1032-440270,c5348.php",
+    "114": "https://cgjh.hcc.edu.tw/p/405-1032-490406,c5348.php?Lang=zh-tw",
+    "115": "https://jajh.hcc.edu.tw/p/406-1006-541909,r1.php"
+  },
+  "answer_key_sources": {
+    "111": "https://web.cyvs.tyc.edu.tw/html/uploads/tadnews/file/nsn_13877_1.pdf",
+    "112": "https://www.grow22.com/download/112/112P_Answer.pdf",
+    "113": "https://www.wincenter.com.tw/activity/wincenter/exam/2024/doc/113P_Answer.pdf",
+    "114": "https://www.grow22.com/download/114/114_cp/07_114P_Answer.pdf",
+    "115": "https://invoice.cof.tw/cap/2026/115P_Answer.pdf"
+  }
 }
