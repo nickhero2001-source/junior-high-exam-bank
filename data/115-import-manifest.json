@@ -1,0 +1,66 @@
+{
+  "exam_year": 115,
+  "title": "115年國中教育會考正式題本匯入清冊",
+  "status": "source_files_received_import_not_yet_completed",
+  "source_files": [
+    {"subject":"國文","filename":"115P_Chinese.pdf","pdf_pages":15,"question_count":42,"question_type":"single_choice","status":"received_text_extraction_verified"},
+    {"subject":"英文閱讀","filename":"115P_English.pdf","pdf_pages":15,"question_count":43,"question_type":"single_choice","status":"received_text_extraction_verified"},
+    {"subject":"數學","filename":"115P_Math.pdf","pdf_pages":14,"multiple_choice_count":25,"constructed_response_count":2,"status":"received_text_extraction_verified"},
+    {"subject":"社會","filename":"115P_Society.pdf","pdf_pages":15,"question_count":54,"question_type":"single_choice","status":"received_text_extraction_verified"},
+    {"subject":"自然","filename":"115P_Nature.pdf","pdf_pages":15,"question_count":50,"question_type":"single_choice","status":"received_text_extraction_verified"},
+    {"subject":"英文聽力","filename":"115P_Listening.zip","embedded_pdf":"Listening/115P_Listening.pdf","pdf_pages":6,"question_count":21,"question_type":"three_option_listening","audio_count":27,"status":"received_archive_and_audio_indexed"}
+  ],
+  "listening": {
+    "total_questions": 21,
+    "sections": [
+      {"name":"辨識句意","question_range":[1,3]},
+      {"name":"基本問答","question_range":[4,11]},
+      {"name":"言談理解","question_range":[12,21]}
+    ],
+    "playback_rule":"Each question audio is played twice according to the official test instructions.",
+    "audio_files": [
+      {"sequence":1,"filename":"01 檢查試題本.mp3","question_no":null,"kind":"exam_instruction"},
+      {"sequence":2,"filename":"02 播音開始.mp3","question_no":null,"kind":"exam_instruction"},
+      {"sequence":3,"filename":"03 第一部分.mp3","question_no":null,"kind":"section_intro"},
+      {"sequence":4,"filename":"04 第1題.mp3","question_no":1,"kind":"question_audio"},
+      {"sequence":5,"filename":"05 第2題.mp3","question_no":2,"kind":"question_audio"},
+      {"sequence":6,"filename":"06 第3題.mp3","question_no":3,"kind":"question_audio"},
+      {"sequence":7,"filename":"07 第二部分.mp3","question_no":null,"kind":"section_intro"},
+      {"sequence":8,"filename":"08 第4題.mp3","question_no":4,"kind":"question_audio"},
+      {"sequence":9,"filename":"09 第5題.mp3","question_no":5,"kind":"question_audio"},
+      {"sequence":10,"filename":"10 第6題.mp3","question_no":6,"kind":"question_audio"},
+      {"sequence":11,"filename":"11 第7題.mp3","question_no":7,"kind":"question_audio"},
+      {"sequence":12,"filename":"12 第8題.mp3","question_no":8,"kind":"question_audio"},
+      {"sequence":13,"filename":"13 第9題.mp3","question_no":9,"kind":"question_audio"},
+      {"sequence":14,"filename":"14 第10題.mp3","question_no":10,"kind":"question_audio"},
+      {"sequence":15,"filename":"15 第11題.mp3","question_no":11,"kind":"question_audio"},
+      {"sequence":16,"filename":"16 第三部分.mp3","question_no":null,"kind":"section_intro"},
+      {"sequence":17,"filename":"17 第12題.mp3","question_no":12,"kind":"question_audio"},
+      {"sequence":18,"filename":"18 第13題.mp3","question_no":13,"kind":"question_audio"},
+      {"sequence":19,"filename":"19 第14題.mp3","question_no":14,"kind":"question_audio"},
+      {"sequence":20,"filename":"20 第15題.mp3","question_no":15,"kind":"question_audio"},
+      {"sequence":21,"filename":"21 第16題.mp3","question_no":16,"kind":"question_audio"},
+      {"sequence":22,"filename":"22 第17題.mp3","question_no":17,"kind":"question_audio"},
+      {"sequence":23,"filename":"23 第18題.mp3","question_no":18,"kind":"question_audio"},
+      {"sequence":24,"filename":"24 第19題.mp3","question_no":19,"kind":"question_audio"},
+      {"sequence":25,"filename":"25 第20題.mp3","question_no":20,"kind":"question_audio"},
+      {"sequence":26,"filename":"26 第21題.mp3","question_no":21,"kind":"question_audio"},
+      {"sequence":27,"filename":"27 聽力試題播音完畢.mp3","question_no":null,"kind":"exam_instruction"}
+    ]
+  },
+  "question_count_summary": {
+    "choice_questions_excluding_math_constructed_response": 235,
+    "math_constructed_response": 2,
+    "listening_questions": 21,
+    "note": "英文閱讀與英文聽力分開計算；235題包含國文、英文閱讀、英文聽力、數學選擇題、社會及自然。"
+  },
+  "next_steps": [
+    "逐題結構化題幹與選項，保留圖表、圖片及題組關聯",
+    "逐題匯入並核對官方參考答案",
+    "建立課綱年級、單元、難度及能力指標標籤",
+    "完成聽力音檔託管與播放器整合",
+    "確認題本及音檔重製、公開散布授權後再部署完整題幹"
+  ],
+  "rights_note": "PDF與音檔已收到並完成檔案盤點；本清冊不包含題幹、選項或音檔本體。公開網站重製與散布前仍須確認授權。",
+  "generated_at": "2026-12-25"
+}
