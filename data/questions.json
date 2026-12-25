@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "家庭私人會考題庫；包含原創示範題及115年題本首批文字題。115年答案仍須以官方參考答案逐題核對。",
+  "description": "家庭私人會考題庫；包含原創示範題及115年題本首批文字題。首批12題答案已依參考答案一覽表核對；題目仍需逐頁完整匯入與圖表核驗。",
   "questions": [
     {
       "id": "p001",
@@ -239,10 +239,11 @@
         "本活動摸彩中獎者，憑票根即可至服務臺領取獎品",
         "我不是你的傭人，別以為我可以招之即來，揮之即去"
       ],
-      "answer": 3,
+      "answer": 1,
       "explain": "「招之即來」的「即」表示靠近、來到；其他選項分別表示立刻、似乎、就可以。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-zh-002",
@@ -264,7 +265,8 @@
       "answer": 0,
       "explain": "文章強調鄰近地區的飲食文化交流與相互影響。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-en-002",
@@ -286,7 +288,8 @@
       "answer": 0,
       "explain": "句意是 Rita 一天餵狗很多次，因此狗太胖；feeds 符合語意。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-en-003",
@@ -308,7 +311,8 @@
       "answer": 1,
       "explain": "have knowledge of 表示對……有知識、了解。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-en-004",
@@ -330,7 +334,8 @@
       "answer": 2,
       "explain": "因為惡夢而不斷醒來，表示睡得很糟，terribly 符合語意。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-math-001",
@@ -352,7 +357,8 @@
       "answer": 2,
       "explain": "兩式相加得 3x＝6，因此 x＝2。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-math-004",
@@ -374,7 +380,8 @@
       "answer": 1,
       "explain": "九種等可能組合中，總和為 7 的組合有 (2,5)、(3,4)、(4,3)，共三種，機率最大。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-math-005",
@@ -396,7 +403,8 @@
       "answer": 2,
       "explain": "提出公因數 98.7，得 (2.45＋0.55)×98.7＝3×98.7＝296.1，介於 250 與 300 之間。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-soc-001",
@@ -418,7 +426,8 @@
       "answer": 0,
       "explain": "7 月下旬且造成西南部農損，最符合夏季颱風帶來豪雨的情境。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-soc-002",
@@ -440,7 +449,8 @@
       "answer": 3,
       "explain": "臺灣與日本的外籍移工來源國重疊，且同樣面臨勞動力需求。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-nat-002",
@@ -462,7 +472,8 @@
       "answer": 2,
       "explain": "良好導電性、導熱性及延展性是金屬的典型性質。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     },
     {
       "id": "115-nat-003",
@@ -484,7 +495,8 @@
       "answer": 1,
       "explain": "同族元素最主要的共同特徵是具有相似的化學性質。",
       "type": "single_choice",
-      "answer_status": "待官方答案核對"
+      "answer_status": "已依115年選擇題參考答案一覽表核對",
+      "answer_source": "https://cgjh.hcc.edu.tw/p/404-1032-541558.php（附件：115年國中教育會考選擇題參考答案一覽表.pdf）"
     }
   ]
 }
