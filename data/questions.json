@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "description": "家庭私人會考題庫資料；示範題，非官方歷屆試題。",
+  "questions": [
+    {
+      "id": "p001",
+      "year": "practice",
+      "subject": "國文",
+      "grade": [
+        "七年級"
+      ],
+      "unit": "閱讀理解",
+      "difficulty": "易",
+      "text": "閱讀理解：小安每天放學後整理教室，並不是因為老師要求，而是希望隔天同學能在整潔的環境中學習。這段文字最能表現小安的哪一種態度？",
+      "options": [
+        "追求個人表現",
+        "主動關懷群體",
+        "避免承擔責任",
+        "重視競爭結果"
+      ],
+      "answer": 1,
+      "explain": "小安主動整理教室，目的是讓全班有良好的學習環境，重點在關懷群體，而非個人表現。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p002",
+      "year": "practice",
+      "subject": "國文",
+      "grade": [
+        "八年級"
+      ],
+      "unit": "文意判讀",
+      "difficulty": "中",
+      "text": "「行到水窮處，坐看雲起時」所呈現的心境，最接近下列何者？",
+      "options": [
+        "面對困境仍能從容轉念",
+        "急於突破眼前限制",
+        "對未來感到徬徨不安",
+        "強調凡事必須爭先"
+      ],
+      "answer": 0,
+      "explain": "詩句描寫走到水流盡頭後悠然觀雲，呈現隨遇而安、豁達從容的心境。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p003",
+      "year": "practice",
+      "subject": "英文閱讀",
+      "grade": [
+        "七年級"
+      ],
+      "unit": "基本句型",
+      "difficulty": "易",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "She go to school every day.",
+        "She goes to school every day.",
+        "She going to school every day.",
+        "She gone to school every day."
+      ],
+      "answer": 1,
+      "explain": "主詞 She 是第三人稱單數，現在簡單式的一般動詞 go 要加 -es，成為 goes。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p004",
+      "year": "practice",
+      "subject": "英文閱讀",
+      "grade": [
+        "八年級"
+      ],
+      "unit": "時態",
+      "difficulty": "中",
+      "text": "Tom ______ his homework before dinner yesterday.",
+      "options": [
+        "finishes",
+        "finish",
+        "finished",
+        "finishing"
+      ],
+      "answer": 2,
+      "explain": "句中 yesterday 表示過去時間，動詞使用過去式 finished。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p005",
+      "year": "practice",
+      "subject": "英文閱讀",
+      "grade": [
+        "跨年級"
+      ],
+      "unit": "閱讀理解",
+      "difficulty": "中",
+      "text": "Mia takes the bus to school because it is cheaper than taking a taxi. Why does Mia take the bus?",
+      "options": [
+        "It is faster.",
+        "It is cheaper.",
+        "Her school is closed.",
+        "She dislikes walking."
+      ],
+      "answer": 1,
+      "explain": "because 後面直接說明原因：搭公車比搭計程車便宜。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p006",
+      "year": "practice",
+      "subject": "社會",
+      "grade": [
+        "七年級"
+      ],
+      "unit": "地理：地圖判讀",
+      "difficulty": "易",
+      "text": "地圖上以等高線呈現地形時，等高線越密集通常代表什麼？",
+      "options": [
+        "坡度越平緩",
+        "海拔一定越低",
+        "坡度越陡峭",
+        "降雨量一定越多"
+      ],
+      "answer": 2,
+      "explain": "等高線間距越小，表示相同水平距離內高度變化越大，因此坡度較陡。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p007",
+      "year": "practice",
+      "subject": "社會",
+      "grade": [
+        "八年級"
+      ],
+      "unit": "歷史：史料判讀",
+      "difficulty": "中",
+      "text": "研究歷史事件時，若要了解當時不同群體的生活經驗，下列哪一種做法較適當？",
+      "options": [
+        "只採用單一官方說法",
+        "比較不同立場的文字與圖像史料",
+        "以現代價值直接推測古人想法",
+        "只選擇符合自己看法的資料"
+      ],
+      "answer": 1,
+      "explain": "多方比較不同立場及類型的史料，能降低單一觀點造成的偏誤。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p008",
+      "year": "practice",
+      "subject": "社會",
+      "grade": [
+        "九年級"
+      ],
+      "unit": "公民：權利與責任",
+      "difficulty": "中",
+      "text": "民主社會中，人民行使言論自由時，也應注意下列哪一項原則？",
+      "options": [
+        "可以任意散布未查證資訊",
+        "不得對公共議題表達意見",
+        "應尊重他人權利並承擔法律責任",
+        "只要是個人意見就不受任何限制"
+      ],
+      "answer": 2,
+      "explain": "言論自由受到保障，但仍須尊重他人權利，並遵守法律規範。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p009",
+      "year": "practice",
+      "subject": "國文",
+      "grade": [
+        "跨年級"
+      ],
+      "unit": "成語與語意",
+      "difficulty": "易",
+      "text": "下列哪個成語最適合形容「事先做好充分準備，因此遇到問題時能從容應對」？",
+      "options": [
+        "臨渴掘井",
+        "未雨綢繆",
+        "亡羊補牢",
+        "畫蛇添足"
+      ],
+      "answer": 1,
+      "explain": "未雨綢繆比喻事先做好準備，以防患於未然。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p010",
+      "year": "practice",
+      "subject": "數學",
+      "grade": [
+        "七年級"
+      ],
+      "unit": "整數運算",
+      "difficulty": "易",
+      "text": "計算：(-3)＋8－2 的結果為何？",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "-13"
+      ],
+      "answer": 0,
+      "explain": "先算 -3＋8＝5，再算 5－2＝3。",
+      "type": "single_choice"
+    },
+    {
+      "id": "p011",
+      "year": "practice",
+      "subject": "自然",
+      "grade": [
+        "八年級"
+      ],
+      "unit": "理化：基本測量",
+      "difficulty": "易",
+      "text": "測量液體體積時，使用量筒讀取刻度，視線應如何觀察？",
+      "options": [
+        "由上往下看",
+        "由下往上看",
+        "視線與液面最低處同高",
+        "從任何角度都可以"
+      ],
+      "answer": 2,
+      "explain": "讀取量筒刻度時，視線應與凹液面最低處同高，以減少視差。",
+      "type": "single_choice"
+    }
+  ]
+}
