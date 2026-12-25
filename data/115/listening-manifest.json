@@ -1,0 +1,41 @@
+{
+  "year": 115,
+  "subject": "英文聽力",
+  "question_count": 21,
+  "audio_files": [
+    "04 第1題.mp3",
+    "05 第2題.mp3",
+    "06 第3題.mp3",
+    "08 第4題.mp3",
+    "09 第5題.mp3",
+    "10 第6題.mp3",
+    "11 第7題.mp3",
+    "12 第8題.mp3",
+    "13 第9題.mp3",
+    "14 第10題.mp3",
+    "15 第11題.mp3",
+    "17 第12題.mp3",
+    "18 第13題.mp3",
+    "19 第14題.mp3",
+    "20 第15題.mp3",
+    "21 第16題.mp3",
+    "22 第17題.mp3",
+    "23 第18題.mp3",
+    "24 第19題.mp3",
+    "25 第20題.mp3",
+    "26 第21題.mp3"
+  ],
+  "section_tracks": [
+    "03 第一部分.mp3",
+    "07 第二部分.mp3",
+    "16 第三部分.mp3"
+  ],
+  "instruction_tracks": [
+    "01 檢查試題本.mp3",
+    "02 播音開始.mp3",
+    "27 聽力試題播音完畢.mp3"
+  ],
+  "source_archive": "115P_Listening.zip",
+  "playback_policy": "每題播放原始音檔；需依正式測驗情境播放兩次的規則設計練習模式。音檔順序依 ZIP 內檔名題號整理。",
+  "status": "audio_manifest_verified; question_audio_alignment_pending"
+}
